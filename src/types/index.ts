@@ -6,3 +6,19 @@ export type Todo = {
   completed: boolean;
   createdAt: number;
 };
+
+export type ThemeId =
+  | 'indigo'
+  | 'rose'
+  | 'emerald'
+  | 'amber'
+  | 'violet'
+  | 'sky'
+  | 'dark';
+
+export type Theme = {
+  id: ThemeId;
+  label: string;
+  emoji: string;
+  vars: Record<string, string>;
+};
